@@ -128,6 +128,17 @@ campo a la misma escala y reparto de lugares y habitantes por tamaño. Fuente:
 IGN–CNIG, NGMEP edición 2017 (CC BY 4.0), con población INE a 1/1/2016; contexto
 Natural Earth, dominio público. Contar lugares no mide despoblación.
 
+## Día 10 · Prompting only — El latido de los aeropuertos
+
+- [Abrir la web interactiva](https://mavazvar95.github.io/30DayMapChallenge2026-gallery/day-10-prompting-only/).
+- [Vídeo de demostración · MP4 vertical de 38 segundos](day-10-prompting-only/10-prompting-demo.mp4).
+- Texto del post: [español](day-10-prompting-only/post-linkedin.md) · [inglés](day-10-prompting-only/post-linkedin-en.md).
+
+Movimientos diarios IFR de 332 aeropuertos europeos (Eurocontrol, 2016 – mayo de 2022)
+sobre un globo en perspectiva: cada verano Europa se hincha, cada invierno se encoge y
+en abril de 2020 casi se detiene. Fuentes: Eurocontrol vía TidyTuesday, OpenFlights (ODbL)
+y Natural Earth. Se cuentan llegadas más salidas.
+
 ## Procedencia
 
 Análisis y cartografía realizados con Python/GIS. Solo se incluyen los productos de publicación: no hay datasets originales, entornos virtuales ni historial del repositorio de trabajo TEST.

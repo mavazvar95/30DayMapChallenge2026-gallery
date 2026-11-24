@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El latido de los aeropuertos · 10/30 Prompting only</title>
+<meta name="description" content="Movimientos diarios de 332 aeropuertos europeos entre 2016 y mayo de 2022, con España en primer plano. Datos de Eurocontrol.">
+<meta name="theme-color" content="#0b0920">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/InterDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Manrope-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/B612Mono-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" id="app" data-state="loading">
+  <header class="masthead">
+    <span class="mast-day"><i class="pic"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 0 0-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg></i><span class="bi"><b>10/30 · Prompting only</b><em lang="en">Day 10 of 30</em></span></span>
+    <span class="mast-tag">#30DaysMapChallenge2026</span>
+  </header>
+
+  <section class="intro">
+    <div class="titles">
+      <p class="kicker">Europa · 1 de enero de 2016 – 31 de mayo de 2022</p>
+      <h1><span class="t-a">El latido</span> <span class="t-b">de los aeropuertos</span></h1>
+      <p class="lede">Cada aguja de luz es un aeropuerto. Su altura, los despegues y aterrizajes de ese día.</p>
+    </div>
+  </section>
+
+  <main class="stage">
+    <div class="dash">
+      <button type="button" class="play" id="play" aria-label="Reproducir">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path id="playIcon" d="M7 4.5v15l13-7.5z"/></svg>
+      </button>
+      <div class="when">
+        <p class="date" id="date">—</p>
+        <p class="mode" id="modeLabel">media de 7 días</p>
+      </div>
+      <div class="counter es">
+        <span class="c-label">España · <span id="esN">55</span> aeropuertos</span>
+        <span class="c-value" id="esValue">—</span>
+        <span class="c-delta" id="esDelta">movimientos al día</span>
+      </div>
+      <div class="counter eu">
+        <span class="c-label">Europa · panel de <span id="euN">277</span></span>
+        <span class="c-value" id="euValue">—</span>
+        <span class="c-delta" id="euDelta">movimientos al día</span>
+      </div>
+    </div>
+    <div class="map-wrap" id="mapWrap">
+      <canvas id="map" role="img" aria-label="Mapa de Europa con una aguja por aeropuerto; la altura indica sus movimientos diarios"></canvas>
+      <div class="views" role="group" aria-label="Encuadre del mapa">
+        <button type="button" data-view="europa" aria-pressed="true"><b aria-hidden="true">A</b><span class="bi">Europa<em lang="en">Europe</em></span></button>
+        <button type="button" data-view="espana" aria-pressed="false"><b aria-hidden="true">B</b><span class="bi">España<em lang="en">Spain</em></span></button>
+        <button type="button" data-view="baleares" aria-pressed="false"><b aria-hidden="true">C</b><span class="bi">Baleares<em lang="en">Balearic Islands</em></span></button>
+        <button type="button" data-view="canarias" aria-pressed="false"><b aria-hidden="true">D</b><span class="bi">Canarias<em lang="en">Canary Islands</em></span></button>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <div class="legend-scale">
+          <svg id="legendSpike" width="22" height="60" viewBox="0 0 22 60"></svg>
+          <p><b id="legendValue">1.000</b><br>movimientos<br>al día</p>
+        </div>
+        <p class="legend-keys"><i class="k es"></i>España<br><i class="k eu"></i>Resto de Europa<br><i class="k ref"></i>Misma semana de 2019</p>
+      </div>
+      <div class="tip" id="tip" hidden></div>
+      <p class="loading" id="loading">Cargando 2.343 días de vuelos…</p>
+    </div>
+
+    <section class="timeline" aria-label="Línea de tiempo">
+      <aside class="note" id="note" aria-live="polite">
+        <p class="note-title" id="noteTitle"></p>
+        <p class="note-text" id="noteText"></p>
+      </aside>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Velocidad">
+          <button type="button" data-speed="0.5" aria-pressed="false">×½</button>
+          <button type="button" data-speed="1" aria-pressed="true">×1</button>
+          <button type="button" data-speed="2" aria-pressed="false">×2</button>
+        </div>
+        <div class="seg" role="group" aria-label="Dato mostrado">
+          <button type="button" data-mode="week" aria-pressed="true">Media 7 días</button>
+          <button type="button" data-mode="day" aria-pressed="false">Dato diario</button>
+        </div>
+        <label class="check"><input type="checkbox" id="ghost" checked> <span>Sombra de 2019</span></label>
+      </div>
+      <div class="chart-wrap" id="chartWrap">
+        <canvas id="chart" role="img" aria-label="Movimientos diarios, media de 7 días: panel europeo arriba y España abajo"></canvas>
+      </div>
+      <input type="range" id="slider" min="0" max="2342" step="1" value="0" aria-label="Fecha">
+    </section>
+  </main>
+
+  <aside class="spain" aria-label="Aeropuertos españoles">
+    <h2><i class="pic"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 0 0-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg></i><span class="bi">Aeropuertos de España<em lang="en">Airports in Spain</em></span><i class="arrow" aria-hidden="true">↗</i></h2>
+    <p class="spain-sub" id="spainSub">Movimientos al día en la fecha elegida</p>
+    <div class="regions" id="regions"></div>
+    <p class="board-head" aria-hidden="true"><span>Cód.</span><span>Aeropuerto</span><span>Mov.</span><span>vs 2019</span></p>
+    <ol class="ranking" id="ranking"></ol>
+    <p class="spain-foot" id="spainFoot"></p>
+  </aside>
+
+  <footer class="credits">
+    <p class="author">Miguel Ángel Vázquez Varela</p>
+    <details class="sources">
+      <summary>Fuentes y método</summary>
+      <p>
+      Vuelos: Eurocontrol (ansperformance.eu), vía TidyTuesday 2022-07-12 · movimientos IFR (llegadas + salidas); un vuelo
+      entre dos aeropuertos del conjunto cuenta en ambos · Coordenadas: OpenFlights (ODbL) · Mapa base: Natural Earth ·
+      Vista en perspectiva inclinada sobre el globo: las agujas son radiales y su altura es proporcional a los movimientos; su longitud en pantalla varía algo con la distancia a la cámara. <span id="creditGaps"></span> La serie termina el 31/05/2022.
+    </p>
+    </details>
+  </footer>
+</div>
+<noscript><p style="color:#f3eee6;padding:2rem">Esta pieza necesita JavaScript y servirse por HTTP.</p></noscript>
+<script src="vendor/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
