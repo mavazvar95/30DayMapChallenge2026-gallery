@@ -139,6 +139,17 @@ sobre un globo en perspectiva: cada verano Europa se hincha, cada invierno se en
 en abril de 2020 casi se detiene. Fuentes: Eurocontrol vía TidyTuesday, OpenFlights (ODbL)
 y Natural Earth. Se cuentan llegadas más salidas.
 
+## Día 13 · Interactions — Dónde empieza el atasco
+
+- [Abrir la página del día](https://mavazvar95.github.io/30DayMapChallenge2026-gallery/day-13-interactions/).
+- [Lámina · PNG 2400 × 3000](day-13-interactions/13-interactions-map.png) · [JPG para LinkedIn](day-13-interactions/13-interactions-linkedin.jpg).
+- [Animación · MP4 de 26 segundos](day-13-interactions/13-interactions-demo.mp4).
+- Texto del post: [español](day-13-interactions/post-linkedin.md) · [inglés](day-13-interactions/post-linkedin-en.md).
+
+Ocho cuellos de botella recurrentes de la red vigilada de Barcelona concentran el 31 % de la
+congestión matinal (km·h), 20 laborables de febrero de 2026. Fuente: Ajuntament de Barcelona,
+Estat del trànsit y Relació de trams (CC BY 4.0). Estado categórico, no velocidad ni intensidad.
+
 ## Procedencia
 
 Análisis y cartografía realizados con Python/GIS. Solo se incluyen los productos de publicación: no hay datasets originales, entornos virtuales ni historial del repositorio de trabajo TEST.

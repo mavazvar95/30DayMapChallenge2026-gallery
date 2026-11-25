@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dónde empieza el atasco · 13/30 Interactions</title>
+<style>
+:root{--bg:#EFD3C1;--ink:#2A1C17;--muted:#7B5D50;--acc:#A3101C;--line:#CFA992}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1100px;margin:auto;padding:32px 22px 60px}
+.eyebrow{display:flex;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:12px}
+h1{font-size:clamp(40px,7vw,84px);line-height:1;letter-spacing:-.04em;margin:34px 0 16px;font-weight:900}h1 em{color:var(--acc);font-style:normal}
+.lead{font-size:20px;max-width:800px}.lead b{color:var(--acc)}
+.media{display:grid;grid-template-columns:3fr 2fr;gap:22px;margin:30px 0}
+.media img,.media video{width:100%;display:block;border:1px solid var(--line)}
+h2{font-size:20px;margin:30px 0 8px}p,li{color:var(--muted);max-width:820px}a{color:inherit}
+footer{margin-top:40px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.media{grid-template-columns:1fr}}
+</style></head><body><main>
+<div class="eyebrow"><span>13/30 · Interactions</span><span>#30DayMapChallenge2026</span></div>
+<h1>Dónde empieza<br><em>el atasco</em></h1>
+<p class="lead">Casi cada mañana laborable se activan los mismos 8 cuellos de botella de la red vigilada de Barcelona. Ocupan el 8&nbsp;% de la red, pero ahí empieza el <b>31&nbsp;% de la congestión matinal</b>. Desde cada uno, la retención crece aguas arriba.</p>
+<div class="media">
+<a href="13-interactions-map.png"><img src="13-interactions-map.png" alt="Lámina: mapa de los 8 cuellos de botella recurrentes de Barcelona, diagrama espacio-tiempo de la Ronda de Dalt y comparación entre Rondas y trama urbana"></a>
+<video src="13-interactions-demo.mp4" controls muted playsinline loop preload="metadata" aria-label="Animación de la red vigilada el lunes 9 de febrero de 2026, de 6:00 a 10:00"></video>
+</div>
+<h2>Qué se mide</h2>
+<p>Estado del tráfico de 398 tramos vigilados (fluido, denso, muy denso, congestión) en franjas de 10 minutos, 20 laborables de febrero de 2026, de 6:00 a 11:00. Una retención empieza en un tramo en «muy denso» o «congestión» sin congestión delante; se le suman los tramos de detrás que se congestionan en la hora siguiente. Un cuello es recurrente si se activa al menos 8 de los 20 laborables. La congestión se mide en km·h (longitud congestionada × duración) y se atribuye al cuello aguas abajo.</p>
+<h2>Controles</h2>
+<ul>
+<li>Se excluyen 4 cabezas (Diputació, Via Augusta, Marina y Balmes) cuyo estado coincide con el del tramo vecino entre el 89 y el 100&nbsp;% de las lecturas: el dato no permite distinguir dónde empieza la retención.</li>
+<li>La lista es idéntica con ventanas de seguimiento de 40, 60 y 90 minutos. Con un umbral de 6 días se añaden 1–2 tramos; con 10, caen los dos últimos.</li>
+<li>En la Ronda Litoral junto al Nus de la Trinitat, la cabeza es el último tramo vigilado: el cuello está en el nudo o más allá.</li>
+<li>El cuello de Av. Jordà coincide con las obras de cobertura de la Ronda de Dalt en la Vall d'Hebron (laterales a un carril hasta marzo de 2026).</li>
+</ul>
+<h2>Límites</h2>
+<p>Es un estado categórico, no velocidad, intensidad ni densidad, y un solo mes. Los tramos miden 1–2&nbsp;km, así que las velocidades de crecimiento de la retención son un orden de magnitud. Que la trama semaforizada corte antes la retención es una interpretación. Paral·lel y Diagonal no tienen contraste externo.</p>
+<footer><span>Miguel Ángel Vázquez Varela</span><span>Datos: Ajuntament de Barcelona · Estat del trànsit y Relació de trams (CC BY 4.0) · Límites administrativos: Ajuntament de Barcelona</span></footer>
+</main></body></html>
