@@ -1,0 +1,301 @@
+capital_a,capital_b,min_tiempo_min,trenes,producto_mas_rapido,cuenta
+Cáceres,Madrid,196,32,Intercity,sí
+Badajoz,Madrid,257,12,Intercity,sí
+Badajoz,Cáceres,46,22,Intercity,sí
+San Sebastián,Vitoria,105,15,Intercity,sí
+Bilbao,Logroño,173,2,Intercity,sí
+Bilbao,Zaragoza,287,2,Intercity,sí
+Bilbao,Lleida,354,2,Intercity,sí
+Bilbao,Tarragona,386,2,Intercity,sí
+Barcelona,Bilbao,423,2,Intercity,sí
+Logroño,Zaragoza,112,9,Intercity,sí
+Lleida,Logroño,175,2,Intercity,sí
+Logroño,Tarragona,207,2,Intercity,sí
+Barcelona,Logroño,244,2,Intercity,sí
+Lleida,Zaragoza,42,58,AVE,sí
+Tarragona,Zaragoza,61,54,AVE,sí
+Barcelona,Zaragoza,85,73,AVE,sí
+Lleida,Tarragona,26,70,AVE,sí
+Barcelona,Lleida,60,72,AVE,sí
+Barcelona,Tarragona,31,162,AVE,sí
+Castellón,Valencia,39,39,Regional,sí
+Tarragona,Valencia,131,21,AVE Euromed,sí
+Barcelona,Valencia,167,21,AVE Euromed,sí
+Castellón,Tarragona,79,21,AVE Euromed,sí
+Barcelona,Castellón,115,21,AVE Euromed,sí
+Barcelona,Pamplona,240,9,Intercity,sí
+Barcelona,San Sebastián,376,3,Intercity,sí
+Pamplona,Tarragona,204,9,Intercity,sí
+San Sebastián,Tarragona,338,3,Intercity,sí
+Lleida,Pamplona,170,11,Intercity,sí
+Lleida,San Sebastián,305,4,Intercity,sí
+Pamplona,Zaragoza,103,26,Regional,sí
+San Sebastián,Zaragoza,253,4,Intercity,sí
+Pamplona,San Sebastián,125,4,Intercity,sí
+Lugo,Ourense,94,10,Intercity,sí
+Madrid,Pamplona,204,9,Intercity,sí
+Guadalajara,Pamplona,175,4,Intercity,sí
+Guadalajara,Madrid,29,25,AVE,sí
+Ourense,Pontevedra,70,16,AVE,sí
+León,Pontevedra,341,6,Intercity,sí
+Palencia,Pontevedra,389,4,Intercity,sí
+Burgos,Pontevedra,425,4,Intercity,sí
+Pontevedra,Vitoria,513,4,Intercity,sí
+Pamplona,Pontevedra,571,3,Intercity,sí
+Pontevedra,Zaragoza,693,3,Intercity,sí
+Lleida,Pontevedra,746,3,Intercity,sí
+Pontevedra,Tarragona,778,2,Intercity,sí
+Barcelona,Pontevedra,814,2,Intercity,sí
+León,Ourense,241,8,Intercity,sí
+Ourense,Palencia,289,6,Intercity,sí
+Burgos,Ourense,326,6,Intercity,sí
+Ourense,Vitoria,416,6,Intercity,sí
+Ourense,Pamplona,471,5,Intercity,sí
+Ourense,Zaragoza,593,5,Intercity,sí
+Lleida,Ourense,646,5,Intercity,sí
+Ourense,Tarragona,678,4,Intercity,sí
+Barcelona,Ourense,714,4,Intercity,sí
+León,Palencia,35,43,AVE,sí
+Burgos,León,78,9,Intercity,sí
+León,Vitoria,166,9,Intercity,sí
+León,Pamplona,225,7,Intercity,sí
+León,Zaragoza,347,7,Intercity,sí
+León,Lleida,399,7,Intercity,sí
+León,Tarragona,432,6,Intercity,sí
+Barcelona,León,468,6,Intercity,sí
+Burgos,Palencia,34,15,Intercity,sí
+Palencia,Vitoria,120,15,Regional,sí
+Palencia,Pamplona,180,7,Intercity,sí
+Palencia,Zaragoza,302,7,Intercity,sí
+Lleida,Palencia,355,7,Intercity,sí
+Palencia,Tarragona,387,6,Intercity,sí
+Barcelona,Palencia,423,6,Intercity,sí
+Burgos,Vitoria,75,26,Intercity,sí
+Burgos,Pamplona,134,12,Intercity,sí
+Burgos,Zaragoza,243,11,Intercity,sí
+Burgos,Lleida,315,7,Intercity,sí
+Burgos,Tarragona,347,6,Intercity,sí
+Barcelona,Burgos,383,6,Intercity,sí
+Pamplona,Vitoria,53,21,Intercity,sí
+Vitoria,Zaragoza,166,18,Intercity,sí
+Lleida,Vitoria,228,7,Intercity,sí
+Tarragona,Vitoria,260,6,Intercity,sí
+Barcelona,Vitoria,296,6,Intercity,sí
+Salamanca,Valladolid,65,16,Regional,sí
+Burgos,Salamanca,141,2,Intercity,sí
+Salamanca,Vitoria,218,2,Intercity,sí
+Pamplona,Salamanca,277,2,Intercity,sí
+Salamanca,Zaragoza,386,2,Intercity,sí
+Burgos,Valladolid,36,35,AVE,sí
+Valladolid,Vitoria,126,16,Intercity,sí
+Pamplona,Valladolid,203,4,Intercity,sí
+Valladolid,Zaragoza,312,4,Intercity,sí
+Albacete,Córdoba,323,2,Intercity,sí
+Córdoba,Valencia,202,4,AVE,sí
+Castellón,Córdoba,505,2,Intercity,sí
+Córdoba,Tarragona,270,10,AVE,sí
+Barcelona,Córdoba,305,10,AVE,sí
+Albacete,Valencia,115,8,Intercity,sí
+Albacete,Castellón,177,2,Intercity,sí
+Albacete,Tarragona,294,2,Intercity,sí
+Albacete,Barcelona,352,2,Intercity,sí
+Logroño,Madrid,223,4,Intercity,sí
+Alicante,Barcelona,318,9,AVE Euromed,sí
+Alicante,Tarragona,274,9,AVE Euromed,sí
+Alicante,Castellón,169,9,AVE Euromed,sí
+Alicante,Valencia,115,21,AVE Euromed,sí
+Barcelona,Girona,39,93,AVE,sí
+Girona,Tarragona,80,10,AVE,sí
+Castellón,Girona,171,3,AVE Euromed,sí
+Girona,Valencia,228,3,AVE Euromed,sí
+Alicante,Girona,375,1,AVE Euromed,sí
+Alicante,Murcia,50,38,AVE,sí
+Murcia,Valencia,225,8,Regional,sí
+Córdoba,Sevilla,40,84,AVE,sí
+Ciudad Real,Sevilla,98,19,AVE,sí
+Madrid,Sevilla,156,41,AVE,sí
+Ciudad Real,Córdoba,54,29,AVE,sí
+Córdoba,Madrid,104,72,AVE,sí
+Ciudad Real,Madrid,53,65,AVE,sí
+Córdoba,Málaga,52,34,AVE,sí
+Ciudad Real,Málaga,112,8,AVE,sí
+Madrid,Málaga,164,24,AVE,sí
+Córdoba,Granada,89,20,AVE,sí
+Granada,Madrid,203,10,AVE,sí
+Cádiz,Madrid,263,6,Intercity,sí
+Ciudad Real,Cádiz,214,3,Intercity,sí
+Cádiz,Córdoba,154,24,Intercity,sí
+Cádiz,Sevilla,74,37,Regional,sí
+Almería,Granada,130,12,Regional,sí
+Almería,Córdoba,249,2,Intercity,sí
+Almería,Madrid,371,2,Intercity,sí
+Córdoba,Huelva,134,4,Intercity,sí
+Huelva,Madrid,250,4,Intercity,sí
+Huelva,Sevilla,91,10,Intercity,sí
+Barcelona,Madrid,182,63,AVE,sí
+Madrid,Zaragoza,95,52,AVE,sí
+Barcelona,Guadalajara,177,10,AVE,sí
+Guadalajara,Tarragona,136,10,AVE,sí
+Madrid,Tarragona,147,28,AVE,sí
+Guadalajara,Lleida,119,9,AVE,sí
+Lleida,Madrid,143,23,AVE,sí
+Guadalajara,Zaragoza,70,19,AVE,sí
+Girona,Madrid,243,12,AVE,sí
+Girona,Guadalajara,230,2,AVE,sí
+Girona,Zaragoza,136,10,AVE,sí
+Girona,Lleida,110,4,AVE,sí
+Huesca,Zaragoza,45,17,AVE,sí
+Guadalajara,Huesca,133,4,AVE,sí
+Huesca,Madrid,170,4,AVE,sí
+Barcelona,Ciudad Real,246,8,AVE,sí
+Barcelona,Granada,419,2,AVE,sí
+Ciudad Real,Tarragona,211,8,AVE,sí
+Granada,Tarragona,375,2,AVE,sí
+Ciudad Real,Lleida,181,8,AVE,sí
+Córdoba,Lleida,240,8,AVE,sí
+Granada,Lleida,341,2,AVE,sí
+Ciudad Real,Zaragoza,134,8,AVE,sí
+Córdoba,Zaragoza,193,8,AVE,sí
+Granada,Zaragoza,291,2,AVE,sí
+Ciudad Real,Granada,152,2,AVE,sí
+Barcelona,Sevilla,377,4,AVE,sí
+Sevilla,Tarragona,333,4,AVE,sí
+Lleida,Sevilla,299,4,AVE,sí
+Sevilla,Zaragoza,249,4,AVE,sí
+Cuenca,Sevilla,192,2,AVE,sí
+Sevilla,Valencia,260,2,AVE,sí
+Cuenca,Córdoba,145,2,AVE,sí
+Ciudad Real,Cuenca,83,2,AVE,sí
+Ciudad Real,Valencia,139,2,AVE,sí
+Cuenca,Valencia,54,22,AVE,sí
+Barcelona,Málaga,401,2,AVE,sí
+Málaga,Tarragona,366,2,AVE,sí
+Lleida,Málaga,336,2,AVE,sí
+Málaga,Zaragoza,289,2,AVE,sí
+Burgos,San Sebastián,190,10,Regional,sí
+San Sebastián,Valladolid,243,10,Intercity,sí
+Madrid,San Sebastián,304,10,Intercity,sí
+Madrid,Vitoria,187,12,Intercity,sí
+Burgos,Madrid,93,22,AVE,sí
+Madrid,Valladolid,54,95,AVE,sí
+León,Oviedo,61,16,AVE,sí
+Oviedo,Valladolid,130,14,AVE,sí
+Madrid,Oviedo,188,12,AVE,sí
+León,Valladolid,60,34,AVE,sí
+León,Madrid,116,26,AVE,sí
+Palencia,Santander,148,12,Intercity,sí
+Santander,Valladolid,180,12,Intercity,sí
+Santander,Segovia,221,2,Intercity,sí
+Madrid,Santander,243,6,Intercity,sí
+Cuenca,Santander,348,2,Intercity,sí
+Albacete,Santander,387,2,Intercity,sí
+Alicante,Santander,445,2,Intercity,sí
+Palencia,Valladolid,22,78,AVE,sí
+Palencia,Segovia,57,12,AVLO,sí
+Madrid,Palencia,79,38,AVE,sí
+Cuenca,Palencia,163,6,AVE,sí
+Albacete,Palencia,197,6,AVE,sí
+Alicante,Palencia,250,6,AVE,sí
+Segovia,Valladolid,32,56,AVLO,sí
+Cuenca,Valladolid,133,9,AVLO,sí
+Albacete,Valladolid,167,9,AVLO,sí
+Alicante,Valladolid,222,9,AVLO,sí
+Madrid,Segovia,25,81,AVE,sí
+Cuenca,Segovia,125,3,Intercity,sí
+Albacete,Segovia,163,3,Intercity,sí
+Alicante,Segovia,222,3,Intercity,sí
+Cuenca,Madrid,56,60,AVE,sí
+Albacete,Madrid,90,38,AVE,sí
+Alicante,Madrid,143,31,AVE,sí
+Albacete,Cuenca,31,30,AVE,sí
+Alicante,Cuenca,82,28,AVE,sí
+Albacete,Alicante,48,35,AVE,sí
+Oviedo,Palencia,108,12,AVE,sí
+San Sebastián,Segovia,284,4,Intercity,sí
+Segovia,Vitoria,176,4,Intercity,sí
+Burgos,Segovia,71,14,AVE,sí
+León,Segovia,101,10,AVE,sí
+Oviedo,Segovia,167,4,AVE,sí
+Lugo,Zamora,199,2,Intercity,sí
+Lugo,Madrid,286,2,Intercity,sí
+Ourense,Zamora,69,34,AVE,sí
+Madrid,Ourense,134,36,AVE,sí
+Madrid,Zamora,63,34,AVE,sí
+Cuenca,Oviedo,313,2,Intercity,sí
+Albacete,Oviedo,351,2,Intercity,sí
+Alicante,Oviedo,415,2,Intercity,sí
+Cuenca,León,200,4,AVE,sí
+Albacete,León,234,4,AVE,sí
+Alicante,León,287,4,AVE,sí
+A Coruña,Ourense,67,37,AVLO,sí
+A Coruña,Zamora,145,10,AVLO,sí
+A Coruña,Madrid,214,10,AVE,sí
+Bilbao,Burgos,158,5,Intercity,sí
+Bilbao,Valladolid,207,5,Intercity,sí
+Bilbao,Segovia,245,4,Intercity,sí
+Bilbao,Madrid,275,4,Intercity,sí
+Pontevedra,Zamora,147,7,AVE,sí
+Madrid,Pontevedra,218,8,AVE,sí
+Segovia,Zamora,48,4,AVLO,sí
+Ourense,Segovia,137,4,AVLO,sí
+A Coruña,Segovia,207,2,AVLO,sí
+Logroño,Segovia,220,2,Intercity,sí
+Logroño,Valladolid,183,2,Intercity,sí
+Burgos,Logroño,139,2,Intercity,sí
+Salamanca,Segovia,68,15,Intercity,sí
+Madrid,Salamanca,97,22,Intercity,sí
+Madrid,Valencia,114,33,AVE,sí
+Valencia,Valladolid,186,5,AVE,sí
+Palencia,Valencia,213,3,AVE,sí
+León,Valencia,256,3,AVE,sí
+Burgos,Valencia,224,2,AVE,sí
+Segovia,Valencia,170,1,AVE,sí
+Alicante,Zamora,223,2,AVE,sí
+Alicante,Ourense,294,2,AVE,sí
+Albacete,Zamora,173,2,AVE,sí
+Albacete,Ourense,244,2,AVE,sí
+Cuenca,Zamora,139,2,AVE,sí
+Cuenca,Ourense,210,2,AVE,sí
+Madrid,Murcia,165,12,AVE,sí
+Cuenca,Murcia,147,6,AVE,sí
+Albacete,Murcia,113,10,AVE,sí
+Murcia,Segovia,205,2,AVE,sí
+Murcia,Valladolid,239,3,AVE,sí
+Burgos,Murcia,278,2,AVE,sí
+Castellón,Cuenca,119,4,AVE,sí
+Castellón,Madrid,183,4,AVE,sí
+Madrid,Toledo,34,30,AVANT,sí
+Albacete,Toledo,167,2,AVANT,sí
+Cuenca,Toledo,124,2,AVANT,sí
+Málaga,Sevilla,124,22,AVANT,sí
+Granada,Sevilla,157,8,AVANT,sí
+Granada,Málaga,82,6,AVANT,sí
+A Coruña,Pontevedra,70,35,Regional,sí
+A Coruña,Lugo,91,4,Regional,sí
+Cádiz,Jaén,300,22,Regional,no
+Jaén,Sevilla,209,22,Regional,no
+Córdoba,Jaén,105,26,Regional,no
+Madrid,Ávila,86,35,Regional,sí
+Valladolid,Ávila,69,18,Regional,sí
+Madrid,Soria,166,5,Regional,sí
+Guadalajara,Soria,168,4,Regional,sí
+Cáceres,Sevilla,253,6,Regional,sí
+León,Ávila,178,4,Regional,sí
+Palencia,Ávila,101,12,Regional,sí
+Vitoria,Ávila,238,6,Regional,sí
+Burgos,Ávila,159,6,Regional,sí
+Palencia,San Sebastián,240,4,Regional,sí
+San Sebastián,Ávila,350,4,Regional,sí
+Jaén,Madrid,257,16,Regional,no
+Albacete,Ciudad Real,136,8,Regional,sí
+Alicante,Ciudad Real,238,4,Regional,sí
+Palencia,Salamanca,133,2,Regional,sí
+Valladolid,Zamora,92,2,Regional,sí
+Badajoz,Ciudad Real,252,4,Regional,sí
+Teruel,Zaragoza,168,9,Regional,sí
+Teruel,Valencia,137,6,Regional,sí
+Valencia,Zaragoza,330,6,Regional,sí
+Salamanca,Ávila,65,14,Regional,sí
+Oviedo,Santander,317,4,Regional,sí
+Bilbao,Santander,125,6,Regional,sí
+Bilbao,León,441,2,Regional,sí
