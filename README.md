@@ -150,6 +150,16 @@ Ocho cuellos de botella recurrentes de la red vigilada de Barcelona concentran e
 congestión matinal (km·h), 20 laborables de febrero de 2026. Fuente: Ajuntament de Barcelona,
 Estat del trànsit y Relació de trams (CC BY 4.0). Estado categórico, no velocidad ni intensidad.
 
+## Día 18 · NULL — Trenes que no existen
+
+- [Lámina · PNG 2400 × 3000](day-18-null/18-null-map.png) · [JPG para LinkedIn](day-18-null/18-null-linkedin.jpg).
+- [Texto del post](day-18-null/post-linkedin.md) · [método y límites](day-18-null/methodology.md).
+- [Parejas de capitales con tren directo · CSV](day-18-null/pares-tren-directo.csv) · [script de la lámina](day-18-null/lamina18.py).
+
+De 1.081 parejas de capitales peninsulares, solo 296 tienen al menos un tren directo de Renfe (AV, LD y MD)
+el miércoles 9/12/2026; las otras 785 (73 %) son NULL. Jaén cuenta como NULL por el corte Córdoba–Jaén,
+cubierto en autobús. Plano esquemático, no a escala. Fuente: GTFS de Renfe (descarga del 03/12/2026).
+
 ## Procedencia
 
 Análisis y cartografía realizados con Python/GIS. Solo se incluyen los productos de publicación: no hay datasets originales, entornos virtuales ni historial del repositorio de trabajo TEST.
